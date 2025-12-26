@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+rq
+redis
+supabase
+yt-dlp
+openai
+python-dotenv
+pydantic-settings
+requests
